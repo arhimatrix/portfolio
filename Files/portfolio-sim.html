@@ -1323,8 +1323,8 @@ body {
         <li class="toc-item">
           <span class="toc-num">03</span>
           <span class="toc-title-wrap">
-            <span class="toc-title">Moon Habitats &middot; Lunar Spatial Architecture</span>
-            <span class="toc-sub">Pressurized Module Zoning &middot; Airlock Circulation &middot; Roof Shielding &amp; Cupola Integration</span>
+            <span class="toc-title">Moon Habitats &middot; Isaac Sim Robotics Environments</span>
+            <span class="toc-sub">OpenUSD Multi-Module Outposts &middot; 1.62 m/s&sup2; PhysX &middot; Articulated Hatches &amp; Airlocks</span>
           </span>
           <span class="toc-page">p.15</span>
         </li>
@@ -2121,13 +2121,13 @@ body {
   </div><div class="page dark" style="position:relative;">
     <div class="ch-opener">
       <div class="ch-opener-img">
-        <img src="Moonwalk/vis_p07/vis_05.jpg" alt="Lunar Habitat Spatial Architecture">
+        <img src="MoonHabitat/lunar02_exterior_render.jpg" alt="Lunar Habitat Hub and Spoke Exterior on Moon Terrain">
       </div>
       <div class="ch-opener-content">
-        <div class="ch-kicker">Chapter 03 &middot; Extraterrestrial Architecture &amp; Spatial Planning</div>
+        <div class="ch-kicker">Chapter 03 &middot; Isaac Sim Robotics Training Environments</div>
         <div class="ch-title">Moon Habitats</div>
-        <div class="ch-subtitle">Multi-Level Pressurized Outpost Planning, Airlock Zoning &amp; Cupola Integration</div>
-        <div class="ch-theme-line"><strong>Architectural CAD Spatial Planning &middot; Sub-Surface &amp; Surface Pressurized Volumes</strong><br><br>Detailed architectural layout and dimensional planning for multi-level lunar habitation modules: organizing pressurized crew quarters, life-support equipment bays, central vertical circulation cores, radiation-shielded roof slabs, and optical observation cupola apertures.</div>
+        <div class="ch-subtitle">OpenUSD Lunar Outpost Environments for Autonomous Robotics Training</div>
+        <div class="ch-theme-line"><strong>Isaac Sim (PhysX) &middot; OpenUSD Multi-Module Scenes &middot; Articulated Hatches, Drawers &amp; Airlocks</strong><br><br>Three multi-module lunar habitation testbeds (<code>lunar_01_dome_triplet</code>, <code>lunar_02_hub_and_spoke</code>, and <code>lunar_03_shielded_inflatable</code>) engineered from architectural CAD into NVIDIA Isaac Sim with 1.62 m/s&sup2; lunar gravity, regolith-shielded exteriors, pressurized lab/crew interiors, and articulated manipulation targets.</div>
       </div>
     </div>
     <div class="ch-num">03</div>
@@ -2144,44 +2144,44 @@ body {
     <div class="ch-content" style="padding:3mm 10mm 2mm; display:flex; flex-direction:column; gap:2.5mm; flex:1; min-height:0;">
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:5mm; flex-shrink:0;">
         <div>
-          <div class="ch-section-kicker">Spatial Program &amp; Pressurized Floor Zoning</div>
+          <div class="ch-section-kicker">CAD-to-OpenUSD Habitat Architecture &amp; PhysicsScene</div>
           <div class="ch-summary" style="font-size:6.8pt; line-height:1.45;">
-            Developed in Rhino 3D and architectural CAD, the Moon Habitat series investigates compact, modular floor plates (e.g. 6.4m &times; 10.2m primary volume and multi-bay 16.5m &times; 11.1m configurations) balancing radiation shielding thickness, acoustic zoning between mechanical life-support bays and private crew berths, and unobstructed emergency egress paths.
+            Built from architectural CAD into structured OpenUSD stage hierarchies (<code>Hub</code>, <code>N_Crew</code>, <code>Workshop</code>, <code>B_Lab</code>, <code>Tunnel_N/W/S/E</code>, <code>Airlock_W/E</code>, <code>Site</code>), each lunar outpost runs in <strong>NVIDIA Isaac Sim (RTX Real-Time 2.0 / PhysX)</strong> at 1.62 m/s&sup2; gravity for interior navigation, airlock traversal, and mobile manipulation training.
           </div>
         </div>
         <div>
-          <div class="ch-section-kicker">Roof Shielding &amp; Observation Cupola</div>
+          <div class="ch-section-kicker">Articulated Manipulation &amp; Multi-Zone Training</div>
           <div class="ch-summary" style="font-size:6.8pt; line-height:1.45;">
-            Upper structural slabs integrate a 1.20m &times; 1.20m recessed observation cupola ring with four perimeter service penetrations and an extended airlock vestibule, enabling pressurized optical monitoring of exterior robotic operations while maintaining structural continuity.
+            Pressurized interiors pair PBR material fidelity with rigid-body colliders and articulated sub-assemblies (<code>Floor_Hatch_Lid</code>, <code>Drawer_Unit_Lab</code>, stowage racks, and bulkhead hatches), bridging exterior regolith-shielded dome traversal with confined indoor robotics tasks.
           </div>
         </div>
       </div>
 
-      <!-- 2x2 CAD Drawings Grid -->
-      <div style="flex:1; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:3mm; min-height:0;">
+      <!-- 3x2 Isaac Sim & Photorealistic Renders Grid -->
+      <div style="flex:1; display:grid; grid-template-columns:1fr 1fr 1fr; grid-template-rows:1fr 1fr; gap:2.5mm; min-height:0;">
         <div style="display:flex; flex-direction:column; min-height:0;">
-          <div style="flex:1; min-height:0; background:#fff; border:0.25mm solid rgba(0,0,0,0.1); display:flex; align-items:center; justify-content:center; padding:1mm;">
-            <img src="MoonHabitat/plan_main.png" alt="Moon Habitat Multi-Bay Floor Plan" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
-          </div>
-          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:5pt; color:var(--muted); text-transform:uppercase;">Multi-Bay Habitat Plan &middot; Central Core &amp; 6 Crew Modules</div>
+          <div style="flex:1; min-height:0; overflow:hidden;"><img src="MoonHabitat/lunar02_exterior_isaac.jpg" alt="Isaac Sim RTX Lunar 02 Hub and Spoke Exterior" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:4.6pt; color:var(--muted); text-transform:uppercase;">Isaac Sim &middot; Lunar 02 Hub &amp; Spoke (1.62 m/s&sup2;)</div>
         </div>
         <div style="display:flex; flex-direction:column; min-height:0;">
-          <div style="flex:1; min-height:0; background:#fff; border:0.25mm solid rgba(0,0,0,0.1); display:flex; align-items:center; justify-content:center; padding:1mm;">
-            <img src="MoonHabitat/plan_02.png" alt="Moon Habitat Compact Module Plan" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
-          </div>
-          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:5pt; color:var(--muted); text-transform:uppercase;">Compact Module Plan (6.4m &times; 10.2m) &amp; Airlock Vestibule</div>
+          <div style="flex:1; min-height:0; overflow:hidden;"><img src="MoonHabitat/lunar01_lab_isaac.jpg" alt="Isaac Sim RTX Lunar 01 Dome Triplet Lab Articulated Hatches" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:4.6pt; color:var(--muted); text-transform:uppercase;">Isaac Sim &middot; Lunar 01 Lab (Hatches &amp; Drawers)</div>
         </div>
         <div style="display:flex; flex-direction:column; min-height:0;">
-          <div style="flex:1; min-height:0; background:#fff; border:0.25mm solid rgba(0,0,0,0.1); display:flex; align-items:center; justify-content:center; padding:1mm;">
-            <img src="MoonHabitat/roof_cupola.png" alt="Moon Habitat Roof & Cupola Integration" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
-          </div>
-          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:5pt; color:var(--muted); text-transform:uppercase;">Roof Shielding Slab &middot; 1.20m Cupola Ring &amp; Service Risers</div>
+          <div style="flex:1; min-height:0; overflow:hidden;"><img src="MoonHabitat/lunar03_corridor_isaac.jpg" alt="Isaac Sim RTX Lunar 03 Shielded Inflatable Corridor" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:4.6pt; color:var(--muted); text-transform:uppercase;">Isaac Sim &middot; Lunar 03 Inflatable Corridor</div>
         </div>
         <div style="display:flex; flex-direction:column; min-height:0;">
-          <div style="flex:1; min-height:0; background:#fff; border:0.25mm solid rgba(0,0,0,0.1); display:flex; align-items:center; justify-content:center; padding:1mm;">
-            <img src="MoonHabitat/cupola_detail.png" alt="Moon Habitat Cupola Optical Detail" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
-          </div>
-          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:5pt; color:var(--muted); text-transform:uppercase;">Cupola Aperture &amp; Structural Framing Detail</div>
+          <div style="flex:1; min-height:0; overflow:hidden;"><img src="MoonHabitat/lunar02_cupola_render.jpg" alt="Lunar 02 Hub Cupola Ring and Operations Bay" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:4.6pt; color:var(--muted); text-transform:uppercase;">Lunar 02 &middot; Cupola Ring &amp; Operations Bay</div>
+        </div>
+        <div style="display:flex; flex-direction:column; min-height:0;">
+          <div style="flex:1; min-height:0; overflow:hidden;"><img src="MoonHabitat/lunar01_lab_render.jpg" alt="Lunar 01 Dome Triplet Lab Stowage and Airlock Tunnel" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:4.6pt; color:var(--muted); text-transform:uppercase;">Lunar 01 &middot; Lab Stowage &amp; Airlock Tunnel</div>
+        </div>
+        <div style="display:flex; flex-direction:column; min-height:0;">
+          <div style="flex:1; min-height:0; overflow:hidden;"><img src="MoonHabitat/lunar03_corridor_render.jpg" alt="Lunar 03 Shielded Inflatable Pressurized Corridor" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+          <div style="flex-shrink:0; padding-top:0.6mm; font-family:var(--f-m); font-size:4.6pt; color:var(--muted); text-transform:uppercase;">Lunar 03 &middot; Pressurized Cabin Corridor</div>
         </div>
       </div>
     </div>
