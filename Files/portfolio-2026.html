@@ -1388,7 +1388,7 @@ body {
           <div style="background:rgba(0,0,0,0.025); border-left:0.6mm solid var(--teal); padding:1.8mm 2.4mm; margin-bottom:2.2mm;">
             <div style="font-family:var(--f-m); font-size:5.2pt; font-weight:700; color:var(--teal); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:0.6mm;">About Me</div>
             <div style="font-family:var(--f-s); font-size:6pt; line-height:1.4; color:var(--ink);">
-              Architect, spatial intelligence designer, and systems architect bridging large-scale terrestrial infrastructure, computational design, autonomous construction, and construction robotics. Combining parametric modeling, MBSE, digital twins, and agentic AI workflows validated in Isaac Sim, Unreal Engine 5, and ROS 2.
+              Simulation specialist, computational architect, and 3D environment designer building physically accurate real-to-sim assets, articulated environments, and multi-robot digital twins. Combining CAD/BIM, OpenUSD, and procedural modeling with rigid-body physics, material/contact tuning, and validation across Isaac Sim, MuJoCo, Gazebo, Unreal Engine 5, and ROS 2.
             </div>
           </div>
 
@@ -1397,11 +1397,11 @@ body {
             <div class="cv-role">Visiting Researcher: Space Robotics Laboratory</div>
             <div class="cv-company">Tohoku University, Sendai &middot; Prof. Kazuya Yoshida</div>
             <div class="cv-period">Sep 2026 &ndash; Current</div>
-            <div class="cv-desc" style="font-size:6pt; line-height:1.36;">
-              <em>Moonwalk 2.0: digital twin and BIM framework for multi-robot construction of a lunar base.</em><br>
-              &bull; Developed parametric definitions in Rhino 8 and Grasshopper for a dry-jointed, topologically interlocking block family enabling self-supporting lunar infrastructure (landing pads, walls, domes, and power columns), tested with 3D-printed scale prototypes.<br>
-              &bull; Formulated multi-robot planning in Grasshopper and Python exported as 4D IFC; packaged as the <strong>Moonwalk Planner</strong> plugin running in Isaac Sim and ROS 2 Motion Stack.<br>
-              &bull; Verified constructibility in Isaac Sim (dome temporary staples, column pins); supervised two students; journal paper in preparation.
+            <div class="cv-desc" style="font-size:5.9pt; line-height:1.34;">
+              <em>Moonwalk 2.0: digital twin and BIM framework for multi-robot lunar base construction.</em><br>
+              &bull; Built parametric CAD/BIM assets in Rhino 8 &amp; Grasshopper for dry-jointed interlocking lunar blocks (pads, domes, power columns), validated with 3D-printed prototypes and 4D IFC export to the <strong>Moonwalk Planner</strong> (Isaac Sim / ROS 2).<br>
+              &bull; Tuned rigid-body physics, lunar gravity (1.62 m/s&sup2;), and dry contact friction (&mu; = 0.7) in <strong>Isaac Sim (PhysX 6.1)</strong>; debugged unseating failures and verified 194/194 stapled dome blocks and 450/450 column elements within 5 mm.<br>
+              &bull; <strong>Kyoto Homes (v5):</strong> Built 7 articulated real-to-sim Japanese residential testbeds with prismatic/revolute joints, 48 OpenUSD VariantSets, and 5 cm Nav2 semantic maps validated across <strong>Isaac Sim, MuJoCo (21 scenes), Gazebo / ROS 2, and glTF 2.0</strong>.
             </div>
           </div>
           <div class="cv-entry" style="padding-bottom:1.3mm; margin-bottom:1.6mm;">
@@ -1493,28 +1493,28 @@ body {
             <div class="cv-section-title" style="margin-bottom:1.4mm;">Technical Skills &amp; Languages</div>
             <div style="display:flex; flex-direction:column; gap:1mm; font-size:5.9pt;">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
-                <span style="color:var(--ink);">Rhino 8 + Grasshopper &middot; Parametric Design</span>
-                <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Expert</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
-                <span style="color:var(--ink);">Revit &middot; Navisworks &middot; AutoCAD / Civil 3D</span>
-                <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Expert</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
-                <span style="color:var(--ink);">4D BIM / IFC &middot; 3ds Max &middot; ArcGIS / EO Data</span>
+                <span style="color:var(--ink);">Isaac Sim (PhysX) &middot; OpenUSD &middot; Unreal Engine 5</span>
                 <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Advanced</span>
               </div>
               <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
-                <span style="color:var(--ink);">Isaac Sim / OpenUSD &middot; Unreal Engine 5</span>
+                <span style="color:var(--ink);">MuJoCo &middot; Gazebo / ROS 2 &middot; AirSim &middot; glTF 2.0</span>
+                <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Proficient</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
+                <span style="color:var(--ink);">Rhino 8 + Grasshopper &middot; Parametric CAD</span>
+                <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Expert</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
+                <span style="color:var(--ink);">Revit &middot; Navisworks &middot; AutoCAD / Civil 3D &middot; 4D IFC</span>
+                <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Expert</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
+                <span style="color:var(--ink);">3ds Max &middot; SolidWorks &middot; FreeCAD &middot; Rigid-Body Tuning</span>
                 <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Advanced</span>
               </div>
               <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
-                <span style="color:var(--ink);">Python</span>
+                <span style="color:var(--ink);">Python &middot; Nav2 / Semantic Mapping &middot; 3D Print</span>
                 <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Upper-Int.</span>
-              </div>
-              <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm;">
-                <span style="color:var(--ink);">ROS 2 &middot; SolidWorks &middot; FreeCAD &middot; TouchDesigner &middot; 3D Print</span>
-                <span style="font-family:var(--f-m); font-size:5pt; color:var(--teal); background:rgba(15,23,42,0.05); padding:0.3mm 1.4mm; border-radius:0.8mm; white-space:nowrap;">Intermediate</span>
               </div>
               <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm; padding-top:0.5mm; border-top:0.2mm solid rgba(0,0,0,0.06);">
                 <span style="color:var(--ink);">Serbian (Native) &middot; English (Fluent) &middot; Hebrew (Basic)</span>
